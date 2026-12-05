@@ -1,14 +1,15 @@
 import React from "react";
  
 export default function MenuSpring() {
- {/*
+ 
  const menuImages = [
-    { src: "/images/menuvoorbladengels.jpg", alt: "Menu voorblad – De Speciaalzaak" },
+   /*{ { src: "/images/menuvoorbladengels.jpg", alt: "Menu voorblad – De Speciaalzaak" },
     { src: "/images/menulunchengels.jpg",    alt: "Lunch menukaart – De Speciaalzaak" },
     { src: "/images/menudrankenengels.jpg",  alt: "Dranken menukaart – De Speciaalzaak" },
     { src: "/images/menuborrelengels.jpg",   alt: "Borrel menukaart – De Speciaalzaak" },
+    */}
   ];
-  */}
+  
 
  
   return (
